@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escáner QR - Asistencia</title>
+  <link rel="stylesheet" href="lector.css" />
+  <script src="https://unpkg.com/html5-qrcode"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🎯 Escaneo de Código QR</h1>
+
+    <label for="zoomNivel">🔍 Nivel de zoom:</label>
+    <input type="range" id="zoomNivel" min="200" max="600" step="50" value="250" />
+    <small>Usa el deslizador para ajustar el área de enfoque</small>
+
+    <div id="reader"></div>
+    <div id="notificacion"></div>
+
+    <button id="descargarLista">📥 Descargar lista</button>
+    <button id="limpiarLista">🧹 Limpiar lista</button>
+
+    <ul id="listaAsistencia"></ul>
+  </div>
+  <script src="lector.js"></script>
+</body>
+</html>
